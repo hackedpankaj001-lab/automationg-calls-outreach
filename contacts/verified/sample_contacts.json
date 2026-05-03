@@ -1,0 +1,22 @@
+[
+  {
+    "name": "John Smith",
+    "company": "TechStart Inc",
+    "phone": "+1234567890",
+    "email": "john@techstart.com",
+    "industry": "SaaS",
+    "revenue": "$2M+",
+    "notes": "Recently funded Series A",
+    "language": "english"
+  },
+  {
+    "name": "Sarah Johnson",
+    "company": "Digital Solutions",
+    "phone": "+1234567891",
+    "email": "sarah@digitalsolutions.com",
+    "industry": "E-commerce",
+    "revenue": "$5M+",
+    "notes": "Looking for website redesign",
+    "language": "english"
+  }
+]
